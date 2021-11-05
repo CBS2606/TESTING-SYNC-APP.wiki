@@ -1,2 +1,1 @@
-Welcome to the TESTING-SYNC-APP wiki!
-mnahhdoiiw;oihfjbcunnhucnoic cbudnnoidhcnoihhjcn
+Welcome to the TESTING-SYNC-APP wiki
